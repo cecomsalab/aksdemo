@@ -1,9 +1,17 @@
-*                                 @cecomsalab
-/infra/component-web.tf           @grosario64 @cecomsalab
-/infra/component-storage.tf       @ogandos @cecomsalab
-/infra/component-monitoring.tf    @ing-gil @cecomsalab
-/infra/component-quota.tf         @welingtonc @cecomsalab
-/docs/components/web.md           @grosario64 @cecomsalab
-/docs/components/storage.md       @ogandos @cecomsalab
-/docs/components/monitoring.md    @ing-gil @cecomsalab
-/docs/components/quota.md         @welingtonc @cecomsalab
+# Lab 10: who must review each file.
+# Replace the placeholders with real GitHub user names before enabling the ruleset.
+# The last matching line wins. One approval from any owner on the line is enough.
+
+# Facilitator owns everything by default (core, providers, pipeline).
+*                                 @ogandos
+
+# Each component is owned by its peer and the facilitator, so the author
+# of a pull request is never the only possible code owner reviewer.
+/infra/component-web.tf           @grosario64 @ogandos
+/infra/component-storage.tf       @ogandos @ogandos
+/infra/component-monitoring.tf    @ing-gil @ogandos
+/infra/component-quota.tf         @welingtonc @ogandos
+/docs/components/web.md           @grosario64 @ogandos
+/docs/components/storage.md       @ogandos @ogandos
+/docs/components/monitoring.md    @ing-gil @ogandos
+/docs/components/quota.md         @welingtonc @ogandos

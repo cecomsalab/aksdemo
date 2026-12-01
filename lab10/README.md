@@ -10,7 +10,12 @@ docs/components/<name>.md                                        one file per pe
 templates/component-example.tf                                   starting point for a component
 solution/                                                        complete example of every component
 .github/workflows/terraform.yml  verify.yml  destroy.yml         shared, owner: facilitator
+setup/                                                           facilitator only, not copied to the team repository
 ```
+
+## Azure environment (facilitator)
+
+`setup/create-azure-environment.sh` creates everything the pipeline needs from an empty subscription: resource providers, a quota check, the resource group `rg-<facilitator>-usa`, the service principal `sp-devops-<facilitator>` (Contributor on that group only), the state storage account, and the values file `~/.devops-capstone.env`. `setup/remove-azure-environment.sh` deletes all of it at the end.
 
 ## Team flow
 
