@@ -1,0 +1,9 @@
+*                                 @cecomsalab
+/infra/component-web.tf           @grosario64 @cecomsalab
+/infra/component-storage.tf       @ogandos @cecomsalab
+/infra/component-monitoring.tf    @ing-gil @cecomsalab
+/infra/component-quota.tf         @welingtonc @cecomsalab
+/docs/components/web.md           @grosario64 @cecomsalab
+/docs/components/storage.md       @ogandos @cecomsalab
+/docs/components/monitoring.md    @ing-gil @cecomsalab
+/docs/components/quota.md         @welingtonc @cecomsalab
