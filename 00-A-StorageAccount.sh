@@ -23,3 +23,5 @@ done
 #Check vCPU Quotas
 az vm list-usage --location southcentralus \
   --query "[?name.value=='standardDASv5Family' || name.value=='cores'].{name:localName, used:currentValue, limit:limit}" -o table
+
+export 
