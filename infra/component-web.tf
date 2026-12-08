@@ -1,7 +1,7 @@
-variable "web_enabled" {
+﻿variable "web_enabled" {
   description = "Enable the web component."
   type        = bool
-  default     = true
+  default     = false
 }
 
 variable "web_replicas" {
@@ -122,3 +122,4 @@ output "web_url" {
   description = "Public URL of the web application."
   value       = try("http://${kubernetes_service_v1.web[0].status[0].load_balancer[0].ingress[0].ip}", null)
 }
+
